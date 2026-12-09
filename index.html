@@ -281,6 +281,7 @@ body.ready #app{opacity:1;transform:none;}
       <div class="si"><span class="sl">ທ່ານ ນາງ ນ້ຳຝົນ</span><span class="sv" id="st-4">0</span></div>
       <div class="si"><span class="sl">ທ່ານ ໂອໄທ</span><span class="sv" id="st-5">0</span></div>
       <div class="si"><span class="sl">ທ່ານ ນາງ ເພັດດາວັນ</span><span class="sv" id="st-6">0</span></div>
+      <div class="si"><span class="sl">ທ່ານ ທິລາຄາ</span><span class="sv" id="st-7">0</span></div>
     </div>
   </aside>
 
@@ -308,6 +309,7 @@ body.ready #app{opacity:1;transform:none;}
       <span class="fc rd" onclick="setChip('ນ້ຳຝົນ');setFilterActive(this)">ທ່ານ ນາງ ນ້ຳຝົນ</span>
       <span class="fc rd" onclick="setChip('ໂອໄທ');setFilterActive(this)">ທ່ານ ໂອໄທ</span>
       <span class="fc rd" onclick="setChip('ເພັດດາວັນ');setFilterActive(this)">ທ່ານ ນາງ ເພັດດາວັນ</span>
+      <span class="fc rd" onclick="setChip('ທິລາຄາ');setFilterActive(this)">ທ່ານ ທິລາຄາ</span>
     </div>
 
     <div class="tbl-wrap">
@@ -359,6 +361,7 @@ body.ready #app{opacity:1;transform:none;}
           <option>ທ່ານ ນາງ ນ້ຳຝົນ ສັນຕິວົງ</option>
           <option>ທ່ານ ໂອໄທ ແກ້ວພັນທະວົງ</option>
           <option>ທ່ານ ນາງ ເພັດດາວັນ ສໍສຳພັນໄຊ</option>
+          <option>ທ່ານ ທິລາຄາ ໂນລາ</option>
         </select>
       </div>
     </div>
@@ -499,6 +502,7 @@ function updateBadges(){
   document.getElementById('st-4').textContent=pd.filter(d=>d.sender&&d.sender.includes('ນ້ຳຝົນ')).length;
   document.getElementById('st-5').textContent=pd.filter(d=>d.sender&&d.sender.includes('ໂອໄທ')).length;
   document.getElementById('st-6').textContent=pd.filter(d=>d.sender&&d.sender.includes('ເພັດດາວັນ')).length;
+  document.getElementById('st-7').textContent=pd.filter(d=>d.sender&&d.sender.includes('ທິລາຄາ')).length;
 }
 
 function filterByPage(){
